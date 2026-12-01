@@ -5,14 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portal Educacional SENAI | Login</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
     <div class="fundo fundo-esquerda"></div>
     <div class="fundo fundo-direita"></div>
 
-    <main class="login">
-        <h1>Bem-vindo ao</h1>
+    <div class="popM" id="popup">
+        <div class="popupVideo">    
+            <span id="xClose">X</span>
+            <h2>Conheça o Portal</h2>
+            <p>Assista o video antes de fazer seu login</p>
+            <iframe width="800" height="430" src="https://www.youtube.com/embed/pbnaDhTSepA?si=-sT1ilVAWt9zkcuK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="frame-video" id="frame"></iframe>
+        </div>
+    </div>
+        
+        <main class="login">
+            <h1>Bem-vindo ao</h1>
         <img src="imgs/logo-portal-senai.png" alt="Logo Senai" class="logo">
         <h2>Faça seu Login e conheça as novidades</h2>
 
@@ -25,5 +35,6 @@
         <p class="links">Não tenho acesso. <a href="#">O que fazer</a></p>
         <a href="#">Esqueci minha senha</a>
     </main>
+
 </body>
 </html>
